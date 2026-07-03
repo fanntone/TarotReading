@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 190">
+  <rect x="1.5" y="1.5" width="117" height="187" rx="10" fill="#2a2150" stroke="#b7a5ec" stroke-width="3"/>
+  <rect x="9" y="9" width="102" height="172" rx="6" fill="none" stroke="#5d4f92" stroke-width="1" stroke-dasharray="3 3"/>
+  <!-- imp body -->
+  <path d="M44,102 q16,-12 32,0 l4,28 q-20,10 -40,0 z" fill="#9a6bc9" stroke="#7d54a8" stroke-width="1.5"/>
+  <!-- head -->
+  <circle cx="60" cy="84" r="17" fill="#b784e0" stroke="#9a6bc9" stroke-width="1.5"/>
+  <!-- horns -->
+  <path d="M46,72 q-4,-10 2,-14 q2,8 6,10z" fill="#f5e6a8" stroke="#d9c26e" stroke-width="1.2"/>
+  <path d="M74,72 q4,-10 -2,-14 q-2,8 -6,10z" fill="#f5e6a8" stroke="#d9c26e" stroke-width="1.2"/>
+  <!-- mischievous face -->
+  <path d="M50,81 q3,-3 6,1" fill="none" stroke="#3d2a5c" stroke-width="1.8" stroke-linecap="round"/>
+  <path d="M64,82 q3,-4 6,-1" fill="none" stroke="#3d2a5c" stroke-width="1.8" stroke-linecap="round"/>
+  <path d="M53,90 q7,6 14,0 l-3,3 q-4,2 -8,0z" fill="#3d2a5c"/>
+  <path d="M58,90 l2,3 2,-3" fill="#fff" stroke="none"/>
+  <ellipse cx="47" cy="88" rx="3.4" ry="2.3" fill="#e88ab0" opacity=".8"/>
+  <ellipse cx="73" cy="88" rx="3.4" ry="2.3" fill="#e88ab0" opacity=".8"/>
+  <!-- little wings -->
+  <path d="M40,100 q-10,-2 -12,-10 q8,0 12,4z" fill="#7d54a8"/>
+  <path d="M80,100 q10,-2 12,-10 q-8,0 -12,4z" fill="#7d54a8"/>
+  <!-- tail -->
+  <path d="M78,128 q14,4 12,-8" fill="none" stroke="#9a6bc9" stroke-width="2.5" stroke-linecap="round"/>
+  <path d="M90,116 l4,3 -5,2z" fill="#9a6bc9"/>
+  <!-- open shackle & loose chain -->
+  <circle cx="38" cy="140" r="6" fill="none" stroke="#e3b858" stroke-width="2.4" stroke-dasharray="20 8"/>
+  <path d="M44,144 q8,6 16,4 q8,-2 14,2" fill="none" stroke="#e3b858" stroke-width="2" stroke-dasharray="4 3" stroke-linecap="round"/>
+  <!-- candy (temptation) -->
+  <g transform="translate(30,112) rotate(-16)">
+    <circle r="4.5" fill="#f2a6c0" stroke="#d98aa8" stroke-width="1.2"/>
+    <path d="M-4.5,0 l-5,-3.5 v7z M4.5,0 l5,-3.5 v7z" fill="#f2a6c0" stroke="#d98aa8" stroke-width="1"/>
+    <path d="M-1.5,-1.5 q1.5,1.5 3,0" fill="none" stroke="#fff" stroke-width="1"/>
+  </g>
+  <!-- stars -->
+  <path d="M86,36 l1.6,4 4,1.6 -4,1.6 -1.6,4 -1.6,-4 -4,-1.6 4,-1.6z" fill="#ffe9b0"/>
+  <circle cx="30" cy="40" r="1.5" fill="#b7a5ec"/>
+  <circle cx="94" cy="158" r="1.5" fill="#8f7ccc"/>
+</svg>

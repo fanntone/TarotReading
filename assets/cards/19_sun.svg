@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 190">
+  <rect x="1.5" y="1.5" width="117" height="187" rx="10" fill="#fff6e8" stroke="#e3b858" stroke-width="3"/>
+  <rect x="9" y="9" width="102" height="172" rx="6" fill="none" stroke="#e8c9a0" stroke-width="1" stroke-dasharray="3 3"/>
+  <!-- sun -->
+  <g transform="translate(60,74)">
+    <g stroke="#f0b64a" stroke-width="4" stroke-linecap="round">
+      <line y1="-34" y2="-44"/><line y1="34" y2="44"/>
+      <line x1="-34" x2="-44"/><line x1="34" x2="44"/>
+      <line x1="-25" y1="-25" x2="-32" y2="-32"/><line x1="25" y1="25" x2="32" y2="32"/>
+      <line x1="25" y1="-25" x2="32" y2="-32"/><line x1="-25" y1="25" x2="-32" y2="32"/>
+    </g>
+    <circle r="27" fill="#ffd98a" stroke="#e8a64b" stroke-width="2.5"/>
+    <path d="M-13,-4 q4,-6 8,0" fill="none" stroke="#7a4a1e" stroke-width="2.2" stroke-linecap="round"/>
+    <path d="M5,-4 q4,-6 8,0" fill="none" stroke="#7a4a1e" stroke-width="2.2" stroke-linecap="round"/>
+    <path d="M-6,7 q6,7 12,0" fill="none" stroke="#7a4a1e" stroke-width="2.2" stroke-linecap="round"/>
+    <ellipse cx="-16" cy="6" rx="5" ry="3.2" fill="#f7a8a0" opacity=".75"/>
+    <ellipse cx="16" cy="6" rx="5" ry="3.2" fill="#f7a8a0" opacity=".75"/>
+  </g>
+  <!-- sunflowers -->
+  <g transform="translate(34,146)">
+    <line x1="0" y1="14" x2="0" y2="4" stroke="#7ab8a4" stroke-width="2" stroke-linecap="round"/>
+    <g fill="#f0b64a"><circle cx="0" cy="-5" r="3"/><circle cx="4.8" cy="-1.5" r="3"/><circle cx="3" cy="4" r="3"/><circle cx="-3" cy="4" r="3"/><circle cx="-4.8" cy="-1.5" r="3"/></g>
+    <circle r="3.2" fill="#8a5a2e"/>
+  </g>
+  <g transform="translate(86,146)">
+    <line x1="0" y1="14" x2="0" y2="4" stroke="#7ab8a4" stroke-width="2" stroke-linecap="round"/>
+    <g fill="#f0b64a"><circle cx="0" cy="-5" r="3"/><circle cx="4.8" cy="-1.5" r="3"/><circle cx="3" cy="4" r="3"/><circle cx="-3" cy="4" r="3"/><circle cx="-4.8" cy="-1.5" r="3"/></g>
+    <circle r="3.2" fill="#8a5a2e"/>
+  </g>
+  <!-- banner wave -->
+  <path d="M26,166 q17,-6 34,0 q17,6 34,0" fill="none" stroke="#e88a7a" stroke-width="2.5" stroke-linecap="round"/>
+  <!-- sparkles -->
+  <path d="M25,32 l2,5 5,2 -5,2 -2,5 -2,-5 -5,-2 5,-2z" fill="#e3b858"/>
+  <path d="M95,130 l1.6,4 4,1.6 -4,1.6 -1.6,4 -1.6,-4 -4,-1.6 4,-1.6z" fill="#d89ec9"/>
+  <circle cx="92" cy="36" r="1.8" fill="#f2a6c0"/>
+</svg>

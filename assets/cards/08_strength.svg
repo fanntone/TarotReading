@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 190">
+  <rect x="1.5" y="1.5" width="117" height="187" rx="10" fill="#fff6e8" stroke="#e3b858" stroke-width="3"/>
+  <rect x="9" y="9" width="102" height="172" rx="6" fill="none" stroke="#e8c9a0" stroke-width="1" stroke-dasharray="3 3"/>
+  <!-- infinity -->
+  <path d="M48,34 c-6,-8 -18,0 -12,7 c6,7 18,-1 12,-7 c6,-8 18,0 12,7 c6,7 18,-1 12,-7" transform="translate(6,0)" fill="none" stroke="#e3b858" stroke-width="2" stroke-linecap="round"/>
+  <!-- lion -->
+  <g transform="translate(60,112)">
+    <g fill="#e8a64b">
+      <circle cx="0" cy="-26" r="5"/><circle cx="13" cy="-23" r="5"/><circle cx="23" cy="-13" r="5"/><circle cx="26" cy="0" r="5"/>
+      <circle cx="23" cy="13" r="5"/><circle cx="13" cy="23" r="5"/><circle cx="0" cy="26" r="5"/><circle cx="-13" cy="23" r="5"/>
+      <circle cx="-23" cy="13" r="5"/><circle cx="-26" cy="0" r="5"/><circle cx="-23" cy="-13" r="5"/><circle cx="-13" cy="-23" r="5"/>
+    </g>
+    <circle r="22" fill="#ffd98a" stroke="#e8a64b" stroke-width="2"/>
+    <path d="M-11,-3 q3,-4 6,0" fill="none" stroke="#7a4a1e" stroke-width="2" stroke-linecap="round"/>
+    <path d="M5,-3 q3,-4 6,0" fill="none" stroke="#7a4a1e" stroke-width="2" stroke-linecap="round"/>
+    <ellipse cx="0" cy="5" rx="3.4" ry="2.6" fill="#c9812e"/>
+    <path d="M0,7 q-4,5 -8,2 M0,7 q4,5 8,2" fill="none" stroke="#7a4a1e" stroke-width="1.8" stroke-linecap="round"/>
+    <ellipse cx="-15" cy="4" rx="3.6" ry="2.5" fill="#f7a8a0" opacity=".85"/>
+    <ellipse cx="15" cy="4" rx="3.6" ry="2.5" fill="#f7a8a0" opacity=".85"/>
+  </g>
+  <!-- girl leaning on lion -->
+  <g transform="translate(60,62)">
+    <circle r="12" fill="#ffe3c9" stroke="#e8b48f" stroke-width="1.5"/>
+    <path d="M-6,-1 q2.5,-3 5,0" fill="none" stroke="#7a4a2e" stroke-width="1.6" stroke-linecap="round"/>
+    <path d="M2,-1 q2.5,-3 5,0" fill="none" stroke="#7a4a2e" stroke-width="1.6" stroke-linecap="round"/>
+    <path d="M-3,5 q3,3 6,0" fill="none" stroke="#7a4a2e" stroke-width="1.6" stroke-linecap="round"/>
+    <ellipse cx="-8" cy="3" rx="2.8" ry="2" fill="#f7a8a0" opacity=".85"/>
+    <ellipse cx="8" cy="3" rx="2.8" ry="2" fill="#f7a8a0" opacity=".85"/>
+    <path d="M-11,-5 q11,-9 22,0 q-3,-2 -6,-1.5 q-8,-4 -16,1.5z" fill="#c98f5a"/>
+    <!-- flower in hair -->
+    <g transform="translate(10,-9)"><circle r="1.4" fill="#e3b858"/><circle cx="0" cy="-2.6" r="1.4" fill="#f2a6c0"/><circle cx="2.5" cy="-.8" r="1.4" fill="#f2a6c0"/><circle cx="1.5" cy="2.1" r="1.4" fill="#f2a6c0"/><circle cx="-1.5" cy="2.1" r="1.4" fill="#f2a6c0"/><circle cx="-2.5" cy="-.8" r="1.4" fill="#f2a6c0"/></g>
+  </g>
+  <!-- hand petting -->
+  <path d="M60,74 q0,10 0,14" stroke="#ffe3c9" stroke-width="4" stroke-linecap="round" fill="none"/>
+  <!-- hearts -->
+  <path d="M30,84 c-2,-3 -6.5,-.5 -4,3 l4,4 l4,-4 c2.5,-3.5 -2,-6 -4,-3z" fill="#f2a6c0"/>
+  <circle cx="92" cy="86" r="1.8" fill="#e3b858"/>
+  <circle cx="88" cy="150" r="1.8" fill="#f2a6c0"/>
+</svg>

@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 190">
+  <rect x="1.5" y="1.5" width="117" height="187" rx="10" fill="#fff6e8" stroke="#e3b858" stroke-width="3"/>
+  <rect x="9" y="9" width="102" height="172" rx="6" fill="none" stroke="#e8c9a0" stroke-width="1" stroke-dasharray="3 3"/>
+  <!-- robe -->
+  <path d="M46,102 q14,-10 28,0 l6,36 q-20,8 -40,0 z" fill="#a8d8c8" stroke="#7ab8a4" stroke-width="1.5"/>
+  <!-- head -->
+  <circle cx="60" cy="84" r="16" fill="#ffe3c9" stroke="#e8b48f" stroke-width="1.5"/>
+  <path d="M52,82 q3,-3.5 6,0" fill="none" stroke="#7a4a2e" stroke-width="1.8" stroke-linecap="round"/>
+  <path d="M62,82 q3,-3.5 6,0" fill="none" stroke="#7a4a2e" stroke-width="1.8" stroke-linecap="round"/>
+  <path d="M57,91 q3,2.5 6,0" fill="none" stroke="#7a4a2e" stroke-width="1.8" stroke-linecap="round"/>
+  <ellipse cx="49" cy="88" rx="3.4" ry="2.3" fill="#f7a8a0" opacity=".8"/>
+  <ellipse cx="71" cy="88" rx="3.4" ry="2.3" fill="#f7a8a0" opacity=".8"/>
+  <!-- small crown -->
+  <path d="M50,70 l2.5,-7 5,5 2.5,-7 2.5,7 5,-5 2.5,7 q-10,3.5 -20,0z" fill="#e3b858" stroke="#c9993a" stroke-width="1.4"/>
+  <!-- scales -->
+  <line x1="60" y1="108" x2="60" y2="96" stroke="#c9993a" stroke-width="2" stroke-linecap="round"/>
+  <line x1="36" y1="108" x2="84" y2="108" stroke="#c9993a" stroke-width="2.2" stroke-linecap="round"/>
+  <g stroke="#c9993a" stroke-width="1.4">
+    <line x1="36" y1="108" x2="30" y2="122"/><line x1="36" y1="108" x2="42" y2="122"/>
+    <line x1="84" y1="108" x2="78" y2="122"/><line x1="84" y1="108" x2="90" y2="122"/>
+  </g>
+  <path d="M28,122 a8,5 0 0 0 16,0z" fill="#f2a6c0" stroke="#d98aa8" stroke-width="1.4"/>
+  <path d="M76,122 a8,5 0 0 0 16,0z" fill="#b7a5ec" stroke="#9a86d4" stroke-width="1.4"/>
+  <!-- heart & star on pans -->
+  <path d="M36,116 c-1.4,-2 -4.4,-.3 -2.7,2 l2.7,2.7 l2.7,-2.7 c1.7,-2.3 -1.3,-4 -2.7,-2z" fill="#e86a8a"/>
+  <path d="M84,114 l1.2,3 3,1.2 -3,1.2 -1.2,3 -1.2,-3 -3,-1.2 3,-1.2z" fill="#ffe9b0"/>
+  <!-- sword behind -->
+  <line x1="60" y1="150" x2="60" y2="166" stroke="#8fb8e8" stroke-width="2.4" stroke-linecap="round"/>
+  <line x1="54" y1="152" x2="66" y2="152" stroke="#c9993a" stroke-width="2.2" stroke-linecap="round"/>
+  <path d="M60,166 l-2.5,-4 h5 z" fill="#8fb8e8"/>
+  <!-- sparkles -->
+  <path d="M28,44 l1.6,4 4,1.6 -4,1.6 -1.6,4 -1.6,-4 -4,-1.6 4,-1.6z" fill="#e3b858"/>
+  <circle cx="92" cy="46" r="1.8" fill="#a8d8c8"/>
+</svg>

@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 190">
+  <rect x="1.5" y="1.5" width="117" height="187" rx="10" fill="#fff6e8" stroke="#e3b858" stroke-width="3"/>
+  <rect x="9" y="9" width="102" height="172" rx="6" fill="none" stroke="#e8c9a0" stroke-width="1" stroke-dasharray="3 3"/>
+  <!-- cliff -->
+  <path d="M14,150 h48 q6,0 6,-8 v-6 h-54 z" fill="#d9c9ec"/>
+  <path d="M14,150 h48 q6,0 6,-8" fill="none" stroke="#b7a5ec" stroke-width="2"/>
+  <!-- bindle stick -->
+  <line x1="72" y1="70" x2="92" y2="58" stroke="#c98f5a" stroke-width="2.5" stroke-linecap="round"/>
+  <circle cx="94" cy="57" r="7" fill="#f2a6c0" stroke="#d98aa8" stroke-width="1.5"/>
+  <!-- body -->
+  <path d="M52,96 q8,-8 16,0 l4,22 q-12,6 -24,0 z" fill="#a8d8c8" stroke="#7ab8a4" stroke-width="1.5"/>
+  <!-- legs: one stepping off -->
+  <line x1="54" y1="118" x2="50" y2="132" stroke="#e8b48f" stroke-width="3.5" stroke-linecap="round"/>
+  <line x1="66" y1="118" x2="76" y2="126" stroke="#e8b48f" stroke-width="3.5" stroke-linecap="round"/>
+  <!-- head -->
+  <circle cx="60" cy="80" r="16" fill="#ffe3c9" stroke="#e8b48f" stroke-width="1.5"/>
+  <path d="M52,78 q3,-4 6,0" fill="none" stroke="#7a4a2e" stroke-width="1.8" stroke-linecap="round"/>
+  <path d="M62,78 q3,-4 6,0" fill="none" stroke="#7a4a2e" stroke-width="1.8" stroke-linecap="round"/>
+  <path d="M56,86 q4,4 8,0" fill="none" stroke="#7a4a2e" stroke-width="1.8" stroke-linecap="round"/>
+  <ellipse cx="49" cy="84" rx="3.5" ry="2.4" fill="#f7a8a0" opacity=".8"/>
+  <ellipse cx="71" cy="84" rx="3.5" ry="2.4" fill="#f7a8a0" opacity=".8"/>
+  <!-- cap with feather -->
+  <path d="M45,74 q15,-14 30,0 q-15,-6 -30,0z" fill="#f2a6c0" stroke="#d98aa8" stroke-width="1.5"/>
+  <path d="M70,66 q8,-8 4,-14" fill="none" stroke="#b7a5ec" stroke-width="2" stroke-linecap="round"/>
+  <!-- flower on cliff -->
+  <g transform="translate(30,128)">
+    <circle r="2.4" fill="#e3b858"/>
+    <circle cx="0" cy="-4.5" r="2.2" fill="#f2a6c0"/><circle cx="4.3" cy="-1.4" r="2.2" fill="#f2a6c0"/>
+    <circle cx="2.6" cy="3.6" r="2.2" fill="#f2a6c0"/><circle cx="-2.6" cy="3.6" r="2.2" fill="#f2a6c0"/>
+    <circle cx="-4.3" cy="-1.4" r="2.2" fill="#f2a6c0"/>
+  </g>
+  <!-- sparkles -->
+  <path d="M28,40 l1.8,4.5 4.5,1.8 -4.5,1.8 -1.8,4.5 -1.8,-4.5 -4.5,-1.8 4.5,-1.8z" fill="#e3b858"/>
+  <circle cx="92" cy="96" r="1.8" fill="#b7a5ec"/>
+  <circle cx="88" cy="34" r="1.6" fill="#f2a6c0"/>
+</svg>

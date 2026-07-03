@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 190">
+  <rect x="1.5" y="1.5" width="117" height="187" rx="10" fill="#2a2150" stroke="#b7a5ec" stroke-width="3"/>
+  <rect x="9" y="9" width="102" height="172" rx="6" fill="none" stroke="#5d4f92" stroke-width="1" stroke-dasharray="3 3"/>
+  <!-- two pillars -->
+  <rect x="20" y="42" width="12" height="100" rx="4" fill="#3b2d6b" stroke="#5d4f92" stroke-width="1.5"/>
+  <rect x="88" y="42" width="12" height="100" rx="4" fill="#4a3c78" stroke="#6b5aa8" stroke-width="1.5"/>
+  <rect x="17" y="38" width="18" height="7" rx="3" fill="#5d4f92"/>
+  <rect x="85" y="38" width="18" height="7" rx="3" fill="#6b5aa8"/>
+  <!-- veil -->
+  <path d="M36,58 q24,14 48,0 v76 h-48 z" fill="#332863" opacity=".7"/>
+  <!-- robe -->
+  <path d="M46,104 q14,-10 28,0 l5,32 q-19,8 -38,0 z" fill="#8fb8e8" stroke="#6f98cc" stroke-width="1.5"/>
+  <!-- head -->
+  <circle cx="60" cy="86" r="16" fill="#ffe3c9" stroke="#e8b48f" stroke-width="1.5"/>
+  <path d="M52,85 q3,2.5 6,0" fill="none" stroke="#7a4a2e" stroke-width="1.8" stroke-linecap="round"/>
+  <path d="M62,85 q3,2.5 6,0" fill="none" stroke="#7a4a2e" stroke-width="1.8" stroke-linecap="round"/>
+  <path d="M57,92 q3,2.5 6,0" fill="none" stroke="#7a4a2e" stroke-width="1.8" stroke-linecap="round"/>
+  <ellipse cx="49" cy="90" rx="3.5" ry="2.4" fill="#f0b0a8" opacity=".8"/>
+  <ellipse cx="71" cy="90" rx="3.5" ry="2.4" fill="#f0b0a8" opacity=".8"/>
+  <!-- crescent crown -->
+  <g transform="translate(60,62)">
+    <circle r="8" fill="#f5e6a8"/>
+    <circle cx="4" cy="-2" r="6.5" fill="#2a2150"/>
+  </g>
+  <!-- scroll -->
+  <rect x="70" y="112" width="16" height="10" rx="3" fill="#fff6e8" stroke="#e8c9a0" stroke-width="1.2"/>
+  <!-- moon phases at bottom -->
+  <circle cx="42" cy="152" r="4" fill="none" stroke="#b7a5ec" stroke-width="1.2"/>
+  <circle cx="60" cy="152" r="4" fill="#f5e6a8"/>
+  <g transform="translate(78,152)"><circle r="4" fill="#f5e6a8"/><circle cx="2.4" cy="-1" r="3.4" fill="#2a2150"/></g>
+  <!-- stars -->
+  <path d="M60,26 l1.6,4 4,1.6 -4,1.6 -1.6,4 -1.6,-4 -4,-1.6 4,-1.6z" fill="#ffe9b0"/>
+  <circle cx="30" cy="28" r="1.4" fill="#b7a5ec"/>
+  <circle cx="92" cy="30" r="1.4" fill="#8f7ccc"/>
+</svg>

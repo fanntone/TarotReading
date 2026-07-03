@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 190">
+  <rect x="1.5" y="1.5" width="117" height="187" rx="10" fill="#fff6e8" stroke="#e3b858" stroke-width="3"/>
+  <rect x="9" y="9" width="102" height="172" rx="6" fill="none" stroke="#e8c9a0" stroke-width="1" stroke-dasharray="3 3"/>
+  <!-- branch -->
+  <line x1="22" y1="40" x2="98" y2="40" stroke="#c98f5a" stroke-width="5" stroke-linecap="round"/>
+  <path d="M30,40 q-4,-8 -10,-8 M88,40 q4,-8 10,-8" fill="none" stroke="#c98f5a" stroke-width="3" stroke-linecap="round"/>
+  <g fill="#a8d8c8">
+    <ellipse cx="26" cy="32" rx="4" ry="2.6" transform="rotate(-30 26 32)"/>
+    <ellipse cx="94" cy="32" rx="4" ry="2.6" transform="rotate(30 94 32)"/>
+  </g>
+  <!-- rope on leg -->
+  <line x1="66" y1="40" x2="66" y2="56" stroke="#e8a64b" stroke-width="2" stroke-dasharray="3 2"/>
+  <!-- legs: one straight up (tied), one crossed -->
+  <line x1="66" y1="56" x2="64" y2="78" stroke="#e8b48f" stroke-width="4" stroke-linecap="round"/>
+  <path d="M56,78 q-8,-8 -14,-4" stroke="#e8b48f" stroke-width="4" stroke-linecap="round" fill="none"/>
+  <!-- body upside down -->
+  <path d="M50,78 q10,-6 20,0 l-2,26 q-8,6 -16,0 z" fill="#8fb8e8" stroke="#6f98cc" stroke-width="1.5"/>
+  <!-- arms relaxed -->
+  <path d="M50,96 q-8,8 -6,14 M70,96 q8,8 6,14" stroke="#ffe3c9" stroke-width="3.6" stroke-linecap="round" fill="none"/>
+  <!-- halo glow -->
+  <circle cx="60" cy="122" r="19" fill="#ffe9b0" opacity=".35"/>
+  <!-- upside-down head -->
+  <circle cx="60" cy="118" r="14" fill="#ffe3c9" stroke="#e8b48f" stroke-width="1.5"/>
+  <path d="M53,119 q2.5,3 5,0" fill="none" stroke="#7a4a2e" stroke-width="1.7" stroke-linecap="round"/>
+  <path d="M62,119 q2.5,3 5,0" fill="none" stroke="#7a4a2e" stroke-width="1.7" stroke-linecap="round"/>
+  <path d="M57,112 q3,-3 6,0" fill="none" stroke="#7a4a2e" stroke-width="1.7" stroke-linecap="round"/>
+  <ellipse cx="50" cy="115" rx="3" ry="2.1" fill="#f7a8a0" opacity=".85"/>
+  <ellipse cx="70" cy="115" rx="3" ry="2.1" fill="#f7a8a0" opacity=".85"/>
+  <path d="M48,126 q12,9 24,0 q-4,6 -12,6 q-8,0 -12,-6z" fill="#c98f5a"/>
+  <!-- falling coin -->
+  <circle cx="32" cy="112" r="4" fill="#e3b858" stroke="#c9993a" stroke-width="1.2"/>
+  <line x1="32" y1="120" x2="32" y2="126" stroke="#e8c9a0" stroke-width="1.5" stroke-dasharray="2 2"/>
+  <!-- sparkles -->
+  <path d="M88,84 l1.4,3.5 3.5,1.4 -3.5,1.4 -1.4,3.5 -1.4,-3.5 -3.5,-1.4 3.5,-1.4z" fill="#b7a5ec"/>
+  <circle cx="90" cy="150" r="1.8" fill="#f2a6c0"/>
+  <circle cx="28" cy="150" r="1.8" fill="#e3b858"/>
+</svg>

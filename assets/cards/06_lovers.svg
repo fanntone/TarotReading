@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 190">
+  <rect x="1.5" y="1.5" width="117" height="187" rx="10" fill="#fff6e8" stroke="#e3b858" stroke-width="3"/>
+  <rect x="9" y="9" width="102" height="172" rx="6" fill="none" stroke="#e8c9a0" stroke-width="1" stroke-dasharray="3 3"/>
+  <!-- sun above -->
+  <g transform="translate(60,40)">
+    <g stroke="#f0b64a" stroke-width="2.5" stroke-linecap="round">
+      <line y1="-12" y2="-17"/><line x1="-12" x2="-17"/><line x1="12" x2="17"/>
+      <line x1="-9" y1="-9" x2="-12" y2="-12"/><line x1="9" y1="-9" x2="12" y2="-12"/>
+    </g>
+    <circle r="9" fill="#ffd98a" stroke="#e8a64b" stroke-width="1.8"/>
+  </g>
+  <!-- big heart between -->
+  <path d="M60,96 c-4,-6 -13,-1 -8,6 l8,8 l8,-8 c5,-7 -4,-12 -8,-6z" fill="#e86a8a"/>
+  <!-- left person -->
+  <g transform="translate(38,96)">
+    <path d="M-11,14 q11,-8 22,0 l3,22 q-14,6 -28,0 z" fill="#f2a6c0" stroke="#d98aa8" stroke-width="1.5"/>
+    <circle r="13" fill="#ffe3c9" stroke="#e8b48f" stroke-width="1.5"/>
+    <path d="M-7,-2 q2.5,-3 5,0" fill="none" stroke="#7a4a2e" stroke-width="1.6" stroke-linecap="round"/>
+    <path d="M2,-2 q2.5,-3 5,0" fill="none" stroke="#7a4a2e" stroke-width="1.6" stroke-linecap="round"/>
+    <path d="M-3,5 q3,3 6,0" fill="none" stroke="#7a4a2e" stroke-width="1.6" stroke-linecap="round"/>
+    <ellipse cx="-9" cy="3" rx="3" ry="2" fill="#f7a8a0" opacity=".9"/>
+    <ellipse cx="9" cy="3" rx="3" ry="2" fill="#f7a8a0" opacity=".9"/>
+    <path d="M-12,-6 q12,-10 24,0 q-4,-3 -8,-2 q-8,-3 -16,2z" fill="#c98f5a"/>
+  </g>
+  <!-- right person -->
+  <g transform="translate(82,96)">
+    <path d="M-11,14 q11,-8 22,0 l3,22 q-14,6 -28,0 z" fill="#b7a5ec" stroke="#9a86d4" stroke-width="1.5"/>
+    <circle r="13" fill="#ffe3c9" stroke="#e8b48f" stroke-width="1.5"/>
+    <path d="M-7,-2 q2.5,-3 5,0" fill="none" stroke="#7a4a2e" stroke-width="1.6" stroke-linecap="round"/>
+    <path d="M2,-2 q2.5,-3 5,0" fill="none" stroke="#7a4a2e" stroke-width="1.6" stroke-linecap="round"/>
+    <path d="M-3,5 q3,3 6,0" fill="none" stroke="#7a4a2e" stroke-width="1.6" stroke-linecap="round"/>
+    <ellipse cx="-9" cy="3" rx="3" ry="2" fill="#f7a8a0" opacity=".9"/>
+    <ellipse cx="9" cy="3" rx="3" ry="2" fill="#f7a8a0" opacity=".9"/>
+    <path d="M-13,-4 q13,-12 26,0 l-2,6 q-11,-8 -22,0 z" fill="#6b4a2e"/>
+  </g>
+  <!-- small hearts -->
+  <path d="M30,64 c-2,-3 -6.5,-.5 -4,3 l4,4 l4,-4 c2.5,-3.5 -2,-6 -4,-3z" fill="#f2a6c0"/>
+  <path d="M92,68 c-1.6,-2.4 -5.2,-.4 -3.2,2.4 l3.2,3.2 l3.2,-3.2 c2,-2.8 -1.6,-4.8 -3.2,-2.4z" fill="#b7a5ec"/>
+  <circle cx="24" cy="140" r="1.8" fill="#e3b858"/>
+  <circle cx="96" cy="140" r="1.8" fill="#f2a6c0"/>
+</svg>

@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 190">
+  <rect x="1.5" y="1.5" width="117" height="187" rx="10" fill="#2a2150" stroke="#b7a5ec" stroke-width="3"/>
+  <rect x="9" y="9" width="102" height="172" rx="6" fill="none" stroke="#5d4f92" stroke-width="1" stroke-dasharray="3 3"/>
+  <!-- ground -->
+  <path d="M20,156 q40,-10 80,0" fill="none" stroke="#5d4f92" stroke-width="2.5" stroke-linecap="round"/>
+  <!-- tower body with worried face -->
+  <path d="M46,150 l3,-70 h22 l3,70z" fill="#8fa3c9" stroke="#6f84ad" stroke-width="1.5"/>
+  <rect x="52" y="120" width="7" height="10" rx="2" fill="#2a2150" opacity=".55"/>
+  <rect x="62" y="102" width="7" height="10" rx="2" fill="#2a2150" opacity=".55"/>
+  <!-- face on tower -->
+  <circle cx="55" cy="92" r="2.4" fill="#2f3d5c"/>
+  <circle cx="67" cy="92" r="2.4" fill="#2f3d5c"/>
+  <ellipse cx="61" cy="99" rx="3" ry="3.6" fill="#2f3d5c"/>
+  <ellipse cx="49" cy="97" rx="3" ry="2" fill="#f0b0a8" opacity=".8"/>
+  <ellipse cx="73" cy="97" rx="3" ry="2" fill="#f0b0a8" opacity=".8"/>
+  <!-- battlement tilting -->
+  <path d="M46,80 l2,-8 6,4 4,-8 5,7 5,-6 3,9z" fill="#6f84ad" stroke="#5c6f94" stroke-width="1.4" transform="rotate(-6 60 76)"/>
+  <!-- crown popping off -->
+  <g transform="translate(84,52) rotate(28)">
+    <path d="M-8,4 l2,-8 4,4 2,-6 2,6 4,-4 2,8 q-8,3 -16,0z" fill="#e3b858" stroke="#c9993a" stroke-width="1.2"/>
+  </g>
+  <!-- lightning -->
+  <path d="M30,26 l14,20 -8,2 12,18 -6,2 10,16" fill="none" stroke="#ffe066" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M52,84 l-4,2 3,3z" fill="#ffe066"/>
+  <!-- sparks -->
+  <path d="M88,84 l1.6,4 4,1.6 -4,1.6 -1.6,4 -1.6,-4 -4,-1.6 4,-1.6z" fill="#ffe066"/>
+  <circle cx="34" cy="70" r="1.8" fill="#ffe066"/>
+  <circle cx="92" cy="120" r="1.6" fill="#f2a6c0"/>
+  <circle cx="28" cy="120" r="1.6" fill="#b7a5ec"/>
+  <!-- small clouds -->
+  <g fill="#4a3c78">
+    <ellipse cx="30" cy="46" rx="9" ry="4.5"/>
+    <ellipse cx="92" cy="34" rx="10" ry="5"/>
+  </g>
+</svg>

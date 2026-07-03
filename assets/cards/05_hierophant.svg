@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 190">
+  <rect x="1.5" y="1.5" width="117" height="187" rx="10" fill="#fff6e8" stroke="#e3b858" stroke-width="3"/>
+  <rect x="9" y="9" width="102" height="172" rx="6" fill="none" stroke="#e8c9a0" stroke-width="1" stroke-dasharray="3 3"/>
+  <!-- arch -->
+  <path d="M28,140 v-56 q32,-26 64,0 v56" fill="none" stroke="#e8d5b8" stroke-width="5" stroke-linecap="round"/>
+  <!-- robe -->
+  <path d="M45,104 q15,-11 30,0 l6,36 q-21,9 -42,0 z" fill="#a8c8e8" stroke="#87a9cc" stroke-width="1.5"/>
+  <path d="M60,106 v28" stroke="#87a9cc" stroke-width="1.5"/>
+  <path d="M54,114 h12 M54,124 h12" stroke="#87a9cc" stroke-width="1.5" stroke-linecap="round"/>
+  <!-- head -->
+  <circle cx="60" cy="86" r="15" fill="#ffe3c9" stroke="#e8b48f" stroke-width="1.5"/>
+  <path d="M53,84 q3,-3.5 6,0" fill="none" stroke="#7a4a2e" stroke-width="1.8" stroke-linecap="round"/>
+  <path d="M62,84 q3,-3.5 6,0" fill="none" stroke="#7a4a2e" stroke-width="1.8" stroke-linecap="round"/>
+  <path d="M56,92 q4,3.5 8,0" fill="none" stroke="#7a4a2e" stroke-width="1.8" stroke-linecap="round"/>
+  <ellipse cx="50" cy="89" rx="3.2" ry="2.2" fill="#f7a8a0" opacity=".8"/>
+  <ellipse cx="70" cy="89" rx="3.2" ry="2.2" fill="#f7a8a0" opacity=".8"/>
+  <!-- mitre hat -->
+  <path d="M50,73 q10,-26 20,0 q-10,4 -20,0z" fill="#e3b858" stroke="#c9993a" stroke-width="1.5"/>
+  <path d="M60,56 v12 M55,62 h10" stroke="#fff6e8" stroke-width="1.8" stroke-linecap="round"/>
+  <!-- crossed keys -->
+  <g transform="translate(60,154)">
+    <g transform="rotate(-24)"><line x1="-10" y1="0" x2="8" y2="0" stroke="#c9993a" stroke-width="2.2" stroke-linecap="round"/><circle cx="-12" cy="0" r="3.4" fill="none" stroke="#c9993a" stroke-width="2"/><path d="M5,0 v3 M8,0 v3" stroke="#c9993a" stroke-width="2" stroke-linecap="round"/></g>
+    <g transform="rotate(24)"><line x1="-10" y1="0" x2="8" y2="0" stroke="#b7a5ec" stroke-width="2.2" stroke-linecap="round"/><circle cx="-12" cy="0" r="3.4" fill="none" stroke="#b7a5ec" stroke-width="2"/><path d="M5,0 v3 M8,0 v3" stroke="#b7a5ec" stroke-width="2" stroke-linecap="round"/></g>
+  </g>
+  <!-- sparkles -->
+  <circle cx="30" cy="52" r="1.8" fill="#b7a5ec"/>
+  <circle cx="90" cy="52" r="1.8" fill="#e3b858"/>
+  <path d="M60,30 l1.6,4 4,1.6 -4,1.6 -1.6,4 -1.6,-4 -4,-1.6 4,-1.6z" fill="#e3b858"/>
+</svg>

@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 190">
+  <rect x="1.5" y="1.5" width="117" height="187" rx="10" fill="#fff6e8" stroke="#e3b858" stroke-width="3"/>
+  <rect x="9" y="9" width="102" height="172" rx="6" fill="none" stroke="#e8c9a0" stroke-width="1" stroke-dasharray="3 3"/>
+  <!-- laurel wreath -->
+  <ellipse cx="60" cy="94" rx="36" ry="44" fill="none" stroke="#7ab8a4" stroke-width="3"/>
+  <g fill="#a8d8c8">
+    <ellipse cx="60" cy="50" rx="4" ry="2.6"/>
+    <ellipse cx="82" cy="58" rx="4" ry="2.6" transform="rotate(40 82 58)"/>
+    <ellipse cx="94" cy="80" rx="4" ry="2.6" transform="rotate(70 94 80)"/>
+    <ellipse cx="94" cy="108" rx="4" ry="2.6" transform="rotate(110 94 108)"/>
+    <ellipse cx="82" cy="130" rx="4" ry="2.6" transform="rotate(140 82 130)"/>
+    <ellipse cx="38" cy="58" rx="4" ry="2.6" transform="rotate(-40 38 58)"/>
+    <ellipse cx="26" cy="80" rx="4" ry="2.6" transform="rotate(-70 26 80)"/>
+    <ellipse cx="26" cy="108" rx="4" ry="2.6" transform="rotate(-110 26 108)"/>
+    <ellipse cx="38" cy="130" rx="4" ry="2.6" transform="rotate(-140 38 130)"/>
+  </g>
+  <!-- ribbon at bottom -->
+  <path d="M52,136 q8,6 16,0 l4,7 -6,-1 -6,5 -6,-5 -6,1z" fill="#e86a8a"/>
+  <!-- dancing figure -->
+  <g transform="translate(60,94)">
+    <path d="M-8,2 q8,-7 16,0 l2,15 q-10,5 -20,0 z" fill="#b7a5ec" stroke="#9a86d4" stroke-width="1.4"/>
+    <!-- arms up celebrating -->
+    <path d="M-7,4 q-9,-6 -8,-14 M7,4 q9,-6 8,-14" stroke="#ffe3c9" stroke-width="3.4" stroke-linecap="round" fill="none"/>
+    <!-- legs dancing -->
+    <path d="M-4,18 q-2,7 -6,9 M4,18 q4,5 3,10" stroke="#ffe3c9" stroke-width="3.4" stroke-linecap="round" fill="none"/>
+    <circle cy="-9" r="12" fill="#ffe3c9" stroke="#e8b48f" stroke-width="1.4"/>
+    <path d="M-6,-11 q2.5,-3.5 5,0 M1,-11 q2.5,-3.5 5,0" fill="none" stroke="#7a4a2e" stroke-width="1.6" stroke-linecap="round"/>
+    <path d="M-3,-4 q3,3.5 6,0" fill="none" stroke="#7a4a2e" stroke-width="1.6" stroke-linecap="round"/>
+    <ellipse cx="-8" cy="-6" rx="2.8" ry="2" fill="#f7a8a0" opacity=".85"/>
+    <ellipse cx="8" cy="-6" rx="2.8" ry="2" fill="#f7a8a0" opacity=".85"/>
+    <path d="M-11,-13 q11,-9 22,0 q-3,-2.5 -7,-2 q-7,-4 -15,2z" fill="#6b4a2e"/>
+    <g transform="translate(9,-18)"><circle r="1.3" fill="#e3b858"/><circle cx="0" cy="-2.4" r="1.3" fill="#f2a6c0"/><circle cx="2.3" cy="-.7" r="1.3" fill="#f2a6c0"/><circle cx="1.4" cy="1.9" r="1.3" fill="#f2a6c0"/><circle cx="-1.4" cy="1.9" r="1.3" fill="#f2a6c0"/><circle cx="-2.3" cy="-.7" r="1.3" fill="#f2a6c0"/></g>
+  </g>
+  <!-- four corner stars -->
+  <path d="M22,26 l1.6,4 4,1.6 -4,1.6 -1.6,4 -1.6,-4 -4,-1.6 4,-1.6z" fill="#e3b858"/>
+  <path d="M98,26 l1.6,4 4,1.6 -4,1.6 -1.6,4 -1.6,-4 -4,-1.6 4,-1.6z" fill="#b7a5ec"/>
+  <path d="M22,152 l1.6,4 4,1.6 -4,1.6 -1.6,4 -1.6,-4 -4,-1.6 4,-1.6z" fill="#f2a6c0"/>
+  <path d="M98,152 l1.6,4 4,1.6 -4,1.6 -1.6,4 -1.6,-4 -4,-1.6 4,-1.6z" fill="#8fb8e8"/>
+</svg>

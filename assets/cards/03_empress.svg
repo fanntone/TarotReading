@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 190">
+  <rect x="1.5" y="1.5" width="117" height="187" rx="10" fill="#fff6e8" stroke="#e3b858" stroke-width="3"/>
+  <rect x="9" y="9" width="102" height="172" rx="6" fill="none" stroke="#e8c9a0" stroke-width="1" stroke-dasharray="3 3"/>
+  <!-- meadow -->
+  <path d="M12,146 q24,-10 48,0 q24,10 48,0 v34 h-96 z" fill="#d4ecd8" opacity=".9"/>
+  <!-- gown -->
+  <path d="M44,104 q16,-12 32,0 l8,38 q-24,10 -48,0 z" fill="#f2a6c0" stroke="#d98aa8" stroke-width="1.5"/>
+  <path d="M56,116 q4,4 8,0" fill="none" stroke="#d98aa8" stroke-width="1.5" stroke-linecap="round"/>
+  <!-- head -->
+  <circle cx="60" cy="84" r="17" fill="#ffe3c9" stroke="#e8b48f" stroke-width="1.5"/>
+  <path d="M51,82 q3,-4 6,0" fill="none" stroke="#7a4a2e" stroke-width="1.8" stroke-linecap="round"/>
+  <path d="M63,82 q3,-4 6,0" fill="none" stroke="#7a4a2e" stroke-width="1.8" stroke-linecap="round"/>
+  <path d="M56,90 q4,4 8,0" fill="none" stroke="#7a4a2e" stroke-width="1.8" stroke-linecap="round"/>
+  <ellipse cx="48" cy="88" rx="3.6" ry="2.5" fill="#f7a8a0" opacity=".85"/>
+  <ellipse cx="72" cy="88" rx="3.6" ry="2.5" fill="#f7a8a0" opacity=".85"/>
+  <!-- flower crown -->
+  <g fill="#f2a6c0">
+    <circle cx="46" cy="70" r="4"/><circle cx="55" cy="66" r="4"/><circle cx="65" cy="66" r="4"/><circle cx="74" cy="70" r="4"/>
+  </g>
+  <g fill="#e3b858">
+    <circle cx="46" cy="70" r="1.6"/><circle cx="55" cy="66" r="1.6"/><circle cx="65" cy="66" r="1.6"/><circle cx="74" cy="70" r="1.6"/>
+  </g>
+  <!-- heart scepter -->
+  <line x1="86" y1="112" x2="92" y2="94" stroke="#c98f5a" stroke-width="2.2" stroke-linecap="round"/>
+  <path d="M92,88 c-3,-4 -9,0 -5,5 l5,5 l5,-5 c4,-5 -2,-9 -5,-5z" fill="#e86a8a"/>
+  <!-- flowers in meadow -->
+  <g transform="translate(30,158)"><circle r="1.8" fill="#e3b858"/><circle cx="0" cy="-3.6" r="1.8" fill="#f2a6c0"/><circle cx="3.4" cy="-1.1" r="1.8" fill="#f2a6c0"/><circle cx="2.1" cy="2.9" r="1.8" fill="#f2a6c0"/><circle cx="-2.1" cy="2.9" r="1.8" fill="#f2a6c0"/><circle cx="-3.4" cy="-1.1" r="1.8" fill="#f2a6c0"/></g>
+  <g transform="translate(88,160)"><circle r="1.8" fill="#e3b858"/><circle cx="0" cy="-3.6" r="1.8" fill="#b7a5ec"/><circle cx="3.4" cy="-1.1" r="1.8" fill="#b7a5ec"/><circle cx="2.1" cy="2.9" r="1.8" fill="#b7a5ec"/><circle cx="-2.1" cy="2.9" r="1.8" fill="#b7a5ec"/><circle cx="-3.4" cy="-1.1" r="1.8" fill="#b7a5ec"/></g>
+  <!-- sparkles -->
+  <path d="M30,42 l1.6,4 4,1.6 -4,1.6 -1.6,4 -1.6,-4 -4,-1.6 4,-1.6z" fill="#f2a6c0"/>
+  <circle cx="90" cy="44" r="1.8" fill="#e3b858"/>
+</svg>
